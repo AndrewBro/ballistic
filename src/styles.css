@@ -65,3 +65,5 @@ main{flex:1;min-width:0}.chart{width:100%;height:100%;position:relative;overflow
 .mbox{position:relative;width:min(340px,100%);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px 20px 20px;text-align:center}
 .mbox h3{margin:0 0 10px;font-size:15px;color:var(--tx)}.mbox p{font-size:13px;line-height:1.5;color:var(--tx);margin:0 0 14px}.mbox .note{color:var(--mut);margin:8px 0 14px}
 .mbox .qr{display:block;margin:0 auto;border-radius:6px;max-width:100%;height:auto}.mbox a.btn{display:block;text-decoration:none;box-sizing:border-box}
+/* monobank-style button: black, white text, rounded */
+.btn.mono{margin:0;background:#000;color:#fff;border:1px solid #3a3a3a;border-radius:12px;padding:12px;font-weight:600;font-size:15px}.btn.mono:hover{background:#1a1a1a}

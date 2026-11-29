@@ -22,6 +22,6 @@ export function Donate({t,onClose}:{t:(k:Key)=>string;onClose:()=>void}){
    <p>{t('supportText')}</p>
    <QR text={JAR_URL} size={200}/>
    <p className="note">{t('supportQr')}</p>
-   <a className="btn fire" href={JAR_URL} target="_blank" rel="noopener noreferrer">{t('supportOpen')}</a>
+   <a className="btn mono" href={JAR_URL} target="_blank" rel="noopener noreferrer">{t('supportOpen')}</a>
   </div>
  </div>}
