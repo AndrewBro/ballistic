@@ -3,7 +3,7 @@ import {solve,pressureFromAlt,stability,ptAt} from '../core/ballistics'
 import {CALIBERS,BULLETS,vFor,Bullet} from '../core/bullets'
 import {dict,Key,Lang} from './i18n'
 import {Chart} from './Chart'
-import {Donate} from './Donate'
+import {Donate,TELEGRAM_URL} from './Donate'
 import {GUNS,gunFor} from '../core/guns'
 import {TARGETS} from '../core/targets'
 import {TargetFace} from '../core/draw/TargetFace'
@@ -138,7 +138,8 @@ export function App(){
    </>}
    </>}
    <div className="shotbar"><button className="btn fire" onClick={()=>setShot(n=>n+1)}>{t('replay')}</button>
-    <button className="lnk heart" onClick={()=>setDonate(true)}>♥ {t('support')}</button></div>
+    <div className="links"><button className="lnk heart" onClick={()=>setDonate(true)}>♥ {t('support')}</button>
+    <a className="lnk tg" href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer">{t('writeAuthor')}</a></div></div>
   </aside>
   {donate&&<Donate t={t} onClose={()=>setDonate(false)}/>}
   <button className="burger" onClick={()=>p({open:!s.open})} aria-label={t('menu')}>☰</button>

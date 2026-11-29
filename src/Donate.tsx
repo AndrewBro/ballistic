@@ -4,6 +4,8 @@ import qrcode from 'qrcode-generator'
 import type {Key} from './i18n'
 
 export const JAR_URL='https://send.monobank.ua/jar/9qfGQEgSzp'
+/** Feedback goes to the author's Telegram. */
+export const TELEGRAM_URL='https://t.me/balabalop'
 
 /** QR code as one SVG path of dark modules (crisp at any size, follows the page colours). */
 function QR({text,size}:{text:string;size:number}){
